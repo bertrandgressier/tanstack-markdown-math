@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@tanstack/markdown':
-        specifier: 1.0.0
-        version: 1.0.0(react@19.3.0)
+        specifier: 1.2.6
+        version: 1.2.6(react@19.3.0)
       '@types/katex':
         specifier: ^0.16.7
         version: 0.16.8
@@ -21,8 +21,8 @@ importers:
         specifier: ^19.0.0
         version: 19.3.0(@types/react@19.3.0)
       katex:
-        specifier: ^0.19.1
-        version: 0.19.1
+        specifier: ^0.19.8
+        version: 0.19.8
       react:
         specifier: ^19.0.0
         version: 19.3.0
@@ -335,8 +335,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@tanstack/markdown@1.0.0':
-    resolution: {integrity: sha512-zE07RepFMbSQlHdnE82twgiVOKy50rP6a/X9UPOOBt8Z8x9lzaPvGpn2zioCnjXMvNt/IQkW5sSalXQ25C/FKw==}
+  '@tanstack/markdown@1.2.6':
+    resolution: {integrity: sha512-1k+sUmamlYm0dzNEFbKcrkxuhFBdV7IuwTGUx5gYRdoB8q8j+bQCEQRPZMBsup3wgGlR+SQgFE3sczdweE3ebw==}
     peerDependencies:
       octane: '>=0.1.12'
       react: '>=18'
@@ -544,8 +544,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  katex@0.19.1:
-    resolution: {integrity: sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==}
+  katex@0.19.8:
+    resolution: {integrity: sha512-LxT5l41WxAVoEok9I95H12lVeGjuij85b074nPZBCSM4oHrRjPI/XELAq6PcjaAIIYPcl1skt9IvHSHxsUuh8A==}
     hasBin: true
 
   magic-string@1.4.3:
@@ -865,7 +865,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.1':
     optional: true
 
-  '@tanstack/markdown@1.0.0(react@19.3.0)':
+  '@tanstack/markdown@1.2.6(react@19.3.0)':
     optionalDependencies:
       react: 19.3.0
 
@@ -1011,7 +1011,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  katex@0.19.1:
+  katex@0.19.8:
     dependencies:
       commander: 15.0.0
 
